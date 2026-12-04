@@ -146,10 +146,10 @@ export default function HomePage() {
               Register Now
             </h2>
             <p className="mt-4 text-base font-semibold text-navy">
-              Fall Session
+              Winter Session
             </p>
             <p className="text-base text-navy">
-              October 3 - December 19, 2026
+              January 9 – April 24 2027
             </p>
             <div className="mt-6">
               <Link
