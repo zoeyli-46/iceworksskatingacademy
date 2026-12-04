@@ -50,6 +50,12 @@ const coaches = [
     image: '/images/coach-sarina.jpg',
     bio: 'Sarina has been figure skating for four years currently working at the STAR 4 Freeskate level and STAR 6/7 Dance. Before becoming a coach, she volunteered as a Program Assistant, helping with CanSkate sessions. She creates an encouraging environment where skaters can build confidence, develop their skills, and enjoy being on the ice.',
   },
+  {
+    name: 'Henry',
+    role: 'Assistant Coach',
+    image: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/henry-FhgJuHcIwLtPLb0L3jacc1GQ4ffnF0.jpg',
+    bio: 'Henry is a competitor coached by National Figure Skating Coach Janis Coyle. He earned gold medals in four events for four years in Buffalo and promotes high standards while coaching students from Learn to Skate through the Star Skate levels. His philosophy is to develop strong skills while instilling a love of skating in every student.',
+  },
 ]
 
 export default function CoachesPage() {
