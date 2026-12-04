@@ -81,6 +81,22 @@ export function SiteFooter() {
                 iceworksacademy@gmail.com
               </a>
             </li>
+            <li className="flex items-center gap-2">
+              <img
+                src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/facebook/default.svg"
+                alt=""
+                aria-hidden="true"
+                className="h-4 w-4 shrink-0"
+              />
+              <a
+                href="https://facebook.com/profile.php?id=61595518900860"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white"
+              >
+                Facebook
+              </a>
+            </li>
           </ul>
         </div>
       </div>
