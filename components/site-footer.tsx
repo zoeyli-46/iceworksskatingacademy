@@ -82,12 +82,19 @@ export function SiteFooter() {
               </a>
             </li>
             <li className="flex items-center gap-2">
-              <img
-                src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/facebook/default.svg"
-                alt=""
+              <svg
                 aria-hidden="true"
-                className="h-4 w-4 shrink-0"
-              />
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-4 w-4 shrink-0 text-ice"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M13.5 8.5h-1a2 2 0 0 0-2 2V16m-1.5-3.5H13" />
+              </svg>
               <a
                 href="https://facebook.com/profile.php?id=61595518900860"
                 target="_blank"
